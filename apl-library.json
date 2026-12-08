@@ -1,0 +1,20 @@
+{
+  "name": "utf8convert",
+  "package": "utf8convert",
+  "version": "1.0.0",
+  "title": "مكتبة utf8convert — مكتبة utf8convert للغة APL للغة APL",
+  "description": "مكتبة utf8convert للغة APL. كلمات عربية للغة APL تلف حزمة utf8convert.",
+  "entry": "utf8convert_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "utf8convert"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "utf8convert"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-utf8convert"
+}
